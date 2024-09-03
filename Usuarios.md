@@ -8,7 +8,7 @@ No requiere authentication.
 `POST /api/users`
 
 ## Request Data
-| Parameter |   Type  | Description | Requirement Type |
+| Parametro |   Tipo  | Descripcion | Requerido? |
 | --- | --- | --- | --- |
 | name | string | Nombre/s del usuario. | Requerido |
 | lastname | string | Apellido/s del usuario. | Requerido |
@@ -25,7 +25,7 @@ No requiere authentication.
 
 ## Response Data
 
-| Parameter |   Type  | Description |
+| Parametro |   Tipo  | Descripcion |
 | --- | --- | --- |
 | name | string | Nombre/s del usuario registrado. |
 | lastname | string | Apellido/s del usuario registrado. |
@@ -50,7 +50,7 @@ No requiere authentication. Como response exitosa envía un token JWT.
 `POST /api/users/login`
 
 ## Request Data
-| Parameter |   Type  | Description | Requirement Type |
+| Parametro |   Tipe  | Description | Requerido? |
 | --- | --- | --- | --- |
 | email | string | Correo electrónico del usuario. | Requerido |
 | password | string | Contraseña del usuario. | Requerido |
@@ -63,7 +63,7 @@ No requiere authentication. Como response exitosa envía un token JWT.
 
 ## Response Data
 
-| Parameter |   Type  | Descripcion |
+| Parametro |   Tipo  | Descripcion |
 | --- | --- | --- |
 | token | Bearer Auth | Token JWT |
 
@@ -73,4 +73,33 @@ No requiere authentication. Como response exitosa envía un token JWT.
   "name": "string",
   "lastname": "string",
   "email": "string"
+}`
+
+#Detalles de Usuario
+Recibe como request el token y envía en la response los datos del usuario
+
+## Authentication
+Requiere authentication.
+
+## URL
+`POST /api/users/details`
+
+## Request Data
+| Parameter |   Type  | Requerido? | Descripcion |
+| --- | --- | Requerido | --- |
+| token | Bearer Auth | Token JWT |
+
+## Response Data
+
+| Parameter |   Type  | Descripcion |
+| --- | --- | --- |
+| token | Bearer Auth | Token JWT |
+
+## Ejemplo de Response
+
+`{
+  "id": 41,
+  "name": "John",
+  "lastname": "Doe",
+  "email": "johndoe@gmail.com"
 }`
