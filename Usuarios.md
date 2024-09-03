@@ -40,6 +40,8 @@ No requiere authentication.
 }`
 
 ***
+***
+
 # Login Usuario / Ingreso de Usuario
 Recibe como request el correo electrónico y contraseña del usuario; lo compara con los valores de la base de datos y en caso de encontrar una coincidencia, envía un token JWT en la response.
 
@@ -75,6 +77,9 @@ No requiere authentication. Como response exitosa envía un token JWT.
   "email": "string"
 }`
 
+***
+***
+
 #Detalles de Usuario
 Recibe como request el token y envía en la response los datos del usuario
 
@@ -103,3 +108,6 @@ Requiere authentication.
   "lastname": "Doe",
   "email": "johndoe@gmail.com"
 }`
+
+***
+***
