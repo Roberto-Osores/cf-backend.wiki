@@ -38,3 +38,39 @@ No requiere authentication.
   "lastname": "string",
   "email": "string"
 }`
+
+***
+# Login Usuario / Ingreso de Usuario
+Recibe como request el correo electrónico y contraseña del usuario; lo compara con los valores de la base de datos y en caso de encontrar una coincidencia, envía un token JWT en la response.
+
+## Authentication
+No requiere authentication. Como response exitosa envía un token JWT.
+
+## URL
+`POST /api/users/login`
+
+## Request Data
+| Parameter |   Type  | Description | Requirement Type |
+| --- | --- | --- | --- |
+| email | string | Correo electrónico del usuario. | Requerido |
+| password | string | Contraseña del usuario. | Requerido |
+
+## Ejemplo de Request
+`{
+  "email": "johndoe@gmail.com",
+  "password": "strongpassword"
+}`
+
+## Response Data
+
+| Parameter |   Type  | Descripcion |
+| --- | --- | --- |
+| token | Bearer Auth | Token JWT |
+
+## Ejemplo de Response
+
+`{
+  "name": "string",
+  "lastname": "string",
+  "email": "string"
+}`
